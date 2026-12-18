@@ -44,14 +44,14 @@ requirements:
     - r-bh
     - r-rapiserialize >=0.1.4
     - r-rcpp
-    - r-stringfish >=0.15.1,<0.19.1
+    - r-stringfish >=0.15.1,<0.19
     - lz4-c
     - zstd
   run:
     - r-base
     - r-rapiserialize >=0.1.4
     - r-rcpp
-    - r-stringfish >=0.15.1,<0.19.1
+    - r-stringfish >=0.15.1,<0.19
 
 test:
   commands:
